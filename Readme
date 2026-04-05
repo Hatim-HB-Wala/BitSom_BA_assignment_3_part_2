@@ -1,0 +1,61 @@
+BITSOM_BA_25111076
+Restaurant Menu & Order Management System
+
+This project focuses on developing a basic restaurant order management system using Python. The goal was to apply fundamental programming concepts and data structures like lists and dictionaries to handle menu operations, customer orders, and inventory tracking.
+
+Project Overview
+
+The system allows users to browse a restaurant menu, add items to a cart, manage stock levels, and analyze sales performance. The entire project is built using core Python concepts without relying on any external libraries.
+
+Data Structure Used
+
+The system is built around three primary datasets:
+
+Menu → Stores details such as item name, category, price, and availability
+Inventory → Maintains stock quantity along with minimum threshold levels
+Sales Log → Records order details and tracks daily revenue
+Functionalities Implemented
+Task 1: Menu Analysis
+Displayed menu items grouped by categories (Starters, Main Course, Desserts)
+Calculated the total number of items in the menu
+Identified how many items are currently available
+Determined the highest-priced item
+Filtered and displayed items costing less than ₹150
+Task 2: Cart Management
+Designed a cart using a list of dictionaries
+Added items with proper validation checks
+Prevented duplicate entries by updating quantity instead of re-adding
+Enabled removal of items from the cart
+Allowed modification of item quantities
+
+Additionally, a complete order process was simulated, including bill generation with:
+
+Subtotal calculation
+GST (5%)
+Final payable amount
+Task 3: Inventory Management
+Created a backup of inventory using deep copy
+Compared original and backup data to track changes
+Updated stock after order placement
+Managed cases where stock was insufficient
+Generated alerts when stock levels dropped below the minimum threshold
+Task 4: Sales Data Analysis
+Computed total revenue for each day
+Identified the day with highest sales
+Found the most frequently ordered item
+Added new sales entries dynamically
+Displayed all orders using enumeration
+Key Concepts Applied
+Lists and dictionaries
+Nested data structures
+Loops and conditional statements
+Functions
+Deep copying (copy.deepcopy)
+String formatting
+Learning Outcome
+
+This project provided a practical understanding of how basic restaurant or food ordering systems work behind the scenes. It also helped strengthen core Python concepts by applying them to a real-world scenario.
+
+Author
+
+Hatim
